@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "notes": "On a TV, the YouTube button in the dock now opens SmartTube.",
-  "url": "https://github.com/kausthubh-coder/krida-releases/releases/download/android-v1.4.0/Krida-1.4.apk",
-  "sha256": "141b3041fd4b9bbae3224c7d47e47fd47198b1f4717e478d6c54f017685e26b9"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "notes": "On a TV, Krida can be your screensaver: just the time and date.",
+  "url": "https://github.com/kausthubh-coder/krida-releases/releases/download/android-v1.5.0/Krida-1.5.apk",
+  "sha256": "3f1fc84cdcd258500ac0a943afece058ac7aa432a81985da927f89b0a85e2505"
 }

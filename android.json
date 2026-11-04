@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "notes": "On a TV, Krida can be your screensaver: just the time and date.",
-  "url": "https://github.com/kausthubh-coder/krida-releases/releases/download/android-v1.5.0/Krida-1.5.apk",
-  "sha256": "3f1fc84cdcd258500ac0a943afece058ac7aa432a81985da927f89b0a85e2505"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "notes": "On a TV, the remote's Home button always brings you back to Krida's Home, and the screensaver's clock is centred.",
+  "url": "https://github.com/kausthubh-coder/krida-releases/releases/download/android-v1.6.0/Krida-1.6.apk",
+  "sha256": "b07415ec60d4cd3162ad5aa6df3f501a7a3a8f54600d40dccc7d78d76ec5c11f"
 }

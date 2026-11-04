@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "notes": "Krida now runs on Google TV: move around with the remote, and it can be your TV's home screen.",
-  "url": "https://github.com/kausthubh-coder/krida-releases/releases/download/android-v1.3.0/Krida-1.3.apk",
-  "sha256": "776c70394f7138ecd82ab60dc0525b81e5974d9de66e997ebc489d7266ac7128"
+  "versionCode": 5,
+  "versionName": "1.4",
+  "notes": "On a TV, the YouTube button in the dock now opens SmartTube.",
+  "url": "https://github.com/kausthubh-coder/krida-releases/releases/download/android-v1.4.0/Krida-1.4.apk",
+  "sha256": "141b3041fd4b9bbae3224c7d47e47fd47198b1f4717e478d6c54f017685e26b9"
 }
